@@ -1,0 +1,31 @@
+KATEGORIA,NAZWA,STAN,KG,CENA
+OWOCE,Jablko,100,1,2.0
+OWOCE,Banan,200,1,5.20
+OWOCE,Winogrona,80,1,7.90
+WARZYWA,Ziemniaki,500,1,1.20
+WARZYWA,Marchew,300,1,2.10
+WARZYWA,Salata,50,0,3.00
+NABIAL,Mleko 2%,120,0,2.80
+NABIAL,Ser zolty,40,1,18.50
+NABIAL,Jogurt naturalny,90,0,1.70
+PIECZYWO,Chleb pszenny,60,0,4.50
+PIECZYWO,Bulka kajzerka,500,0,0.60
+PIECZYWO,Chleb razowy,40,0,5.20
+MIESO,Schab,30,1,24.90
+MIESO,Filet z kurczaka,70,1,21.50
+MIESO,Kielbasa wiejska,50,1,18.20
+NAPOJE,Woda mineralna 1.5L,300,0,2.00
+NAPOJE,Sok pomaranczowy,100,0,4.50
+NAPOJE,Kawa mielona,40,0,19.90
+SLODYCZE,Czekolada mleczna,150,0,3.90
+SLODYCZE,Baton orzechowy,200,0,2.20
+KOSMETYKI,Szampon do wlosow,120,0,12.50
+KOSMETYKI,Odzywka do wlosow,80,0,14.90
+KOSMETYKI,Antyperspirant,200,0,10.20
+KOSMETYKI,Krem do rak,150,0,8.70
+KOSMETYKI,Zel pod prysznic,100,0,9.40
+GARMAZERIA,Salatka jarzynowa,40,1,12.00
+GARMAZERIA,Pastet drobiowy,30,1,16.50
+GARMAZERIA,Ser topiony blok,50,1,18.00
+GARMAZERIA,Paskudka rybna,25,1,22.90
+GARMAZERIA,Uszka z miesem,60,1,15.30

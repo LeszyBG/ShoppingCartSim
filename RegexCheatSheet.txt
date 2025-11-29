@@ -1,0 +1,89 @@
+CHARACTERS
+
+\d - One digit from 0 to 9
+\D - One character that is not a digit
+\w - "word character": ASCII letter,digit or underscore
+\W - One character that is not a word character
+\s - "whitespace character": space, tab, newline, carriage return, vertical tab
+\S - One character that is not a whitespace character
+
+QUANTIFIERS
+
++ - One or more
+{3} - Exactly three times
+{2,4} - Two to four times
+{3,} - Three or more times
+* - Zero or more times
+? - Once or none
+
+MORE CHARACTERS
+
+. - Any character except line break = examples: a.c returns abc or .* returns whatever,man
+\. - A Period = examples: a\.c returns a.c
+\ - Escapes a special character = examples: \. \* \+ \? \$ \^ \/ \\
+
+LOGIC
+
+| - Alteranation/ OR operand
+(...) - Captouring group
+\1 - Contents of group 1
+\2 - Contents of group 2
+(?:...) - None-capturing group 
+
+MORE WHITE-SPACE
+
+\t - Tab
+\r - Carriage return character
+\n - Line feed character
+\r\n - Line separator on Windows
+\N - Perl, PCRE (C, PHP, R…): one character that is not a line break
+\h - Perl, PCRE (C, PHP, R…), Java: one horizontal whitespace character: tab or Unicode space separator		
+\H - One character that is not a horizontal whitespace		
+\v - .NET, JavaScript, Python, Ruby: vertical tab		
+\v - Perl, PCRE (C, PHP, R…), Java: one vertical whitespace character: line feed, carriage return, vertical tab, form feed, paragraph or line separator		
+\V - Perl, PCRE (C, PHP, R…), Java: any character that is not a vertical whitespace		
+\R - Perl, PCRE (C, PHP, R…), Java: one line break (carriage return + line feed pair, and all the characters matched by \v)
+
+MORE QUANTIFIERS
+
++ - The + (one or more) is "greedy"
+? - Makes quantifiers "lazy"
+* - The * (zero or more) is "greedy"
+? - Makes quantifiers "lazy"
+{2,4} - Two to four times, "greedy"
+? - Makes quantifiers "lazy"
+
+CHARACTER CLASSES
+
+- : Range indicator
+[x-y] - One of the characters in the range from x to y
+[^x] - One character that is not x
+[^x-y] - One of the characters not in the range from x to y
+[\d\D] - One character that is a digit or a non-digit [\d\D]+
+[\x41] - Matches the character at hexadecimal position 41 in the ASCII table, i.e. A
+
+ANCHORS AND BOUNDARIES
+
+^ - Start of string or start of line depending on multiline mode. (But when [^inside brackets], it means "not")
+$ - End of string or end of line depending on multiline mode.
+\A - Beginning of string
+\z - Very end of the string
+\Z - End of string or before final line break
+\G - Beginning of String or End of Previous Match
+\b - Word boundary
+\B - Not a word boundary
+
+INLINE MODIFIERS
+(?i) - Case-insensitive mode
+(?s) - DOTALL mode. The dot (.) matches new line characters (\r\n). Also known as "single-line mode" because the dot treats the entire input as a single line
+(?m) - Multiline mode ^ and $ match at the beginning and end of every line
+(?x) - Free-Spacing Mode mode. Also known as comment mode or whitespace mode
+
+LOOKAROUNDS
+
+(?=…) - Positive lookahead
+(?<=…) - Positive lookbehind
+(?!…) - Negative lookahead
+(?<!…) - Negative lookbehind
+
+
